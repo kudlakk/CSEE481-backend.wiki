@@ -1,7 +1,12 @@
 # Database
 
-To get the database running, you will need to download PostgreSQL 13. A download for this can be found here:
+To get the database running, you will need to download PostgreSQL 13. You can find installers here:
+https://www.postgresql.org/download/
 
+In addition, I'm using pgAdmin 4 to view the contents of the database. You can find that here:
+https://www.pgadmin.org/download/
+
+I'll flesh out this guide more whenever I set this up on my Windows machine. I used my Leidos mac to do initial setup stuff, and they have Leidos managed installers for all of this. The basic idea though is that you want to start up a Postgres server using PostgreSQL 13, and you can connect to it using pgAdmin 4. Inside pgAdmin, you can create tables and stuff for the server. On my end, I created a table called test_table with an integer id and a string name. Future goal is to create a universal schema for this db that we can all import and use. 
 
 # Java Backend
 
@@ -58,8 +63,9 @@ Additionally, if the database is running and the server is connected to it, you 
 
 <img width="420" alt="Screen Shot 2022-05-13 at 10 03 04 AM" src="https://user-images.githubusercontent.com/46248021/168300673-4abc4358-7537-4817-96ff-86f06e083f91.png">
 
+### Connecting to DB with Java
 
-
+I used Java Dotenv for setting up environment variables to create db connections ([see here](https://github.com/cdimascio/java-dotenv)). There's a .env.example file in the root directory of the project. You will need to copy the format of this file into your own .env file also in the root directory of the project. Set the environment variables according to your local setup. Do **not** push your local .env file to this repo. I have included .env files in the .gitignore so that shouldn't be an issue. 
 
 
 
