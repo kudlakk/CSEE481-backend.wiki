@@ -65,7 +65,7 @@ Additionally, if the database is running and the server is connected to it, you 
 
 ### Connecting to DB with Java
 
-I used Java Dotenv for setting up environment variables to create db connections ([see here](https://github.com/cdimascio/java-dotenv)). There's a .env.example file in the root directory of the project. You will need to copy the format of this file into your own .env file also in the root directory of the project. Set the environment variables according to your local setup. Do **not** push your local .env file to this repo. I have included .env files in the .gitignore so that shouldn't be an issue. 
+I used Java Dotenv for setting up environment variables to create db connections ([see here](https://github.com/cdimascio/dotenv-java)). There's a .env.example file in the root directory of the project. You will need to copy the format of this file into your own .env file also in the root directory of the project. Set the environment variables according to your local setup. Do **not** push your local .env file to this repo. I have included .env files in the .gitignore so that shouldn't be an issue. 
 
 
 
