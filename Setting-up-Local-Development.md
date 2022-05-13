@@ -48,6 +48,17 @@ To start the server, go to the Gradle Tasks tab in Eclipse and run the bootRun t
 <img width="925" alt="Screen Shot 2022-05-13 at 9 57 23 AM" src="https://user-images.githubusercontent.com/46248021/168299433-0693701c-8603-4121-8e7f-90411b7ecd55.png">
 
 
+### Validation testing
+
+While the server is running, you should be able to see content hosted at `http://localhost:8080/hello`
+
+<img width="411" alt="Screen Shot 2022-05-13 at 10 01 59 AM" src="https://user-images.githubusercontent.com/46248021/168300467-0d586b33-e244-4d43-8054-77aee4124c70.png">
+
+Additionally, if the database is running and the server is connected to it, you should be able to see content at `http://localhost:8080/database` (it just does a SELECT * of test_table)
+
+<img width="420" alt="Screen Shot 2022-05-13 at 10 03 04 AM" src="https://user-images.githubusercontent.com/46248021/168300673-4abc4358-7537-4817-96ff-86f06e083f91.png">
+
+
 
 
 
