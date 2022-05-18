@@ -6,4 +6,4 @@ In this project, there is a .env.example file in the root directory. This file i
 - DB_USER - the username used to access the database
 - DB_PASS - the password used to access the database
 
-Any questions contact kryzstof. Don't commit your .env file to this repository. More information on .env can be found here: https://github.com/cdimascio/java-dotenv
+Any questions contact kryzstof. Don't commit your .env file to this repository. More information on .env can be found here: https://github.com/cdimascio/dotenv-java
