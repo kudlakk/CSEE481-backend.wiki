@@ -59,7 +59,7 @@ While the server is running, you should be able to see content hosted at `http:/
 
 <img width="411" alt="Screen Shot 2022-05-13 at 10 01 59 AM" src="https://user-images.githubusercontent.com/46248021/168300467-0d586b33-e244-4d43-8054-77aee4124c70.png">
 
-Additionally, if the database is running and the server is connected to it, you should be able to see content at `http://localhost:8080/database` (it just does a SELECT * of test_table)
+Additionally, if the database is running and the server is connected to it, you should be able to see content at `http://localhost:8080/database` (it just does a SELECT * of test_table). This assumes that you have created a table called "test_table", configured your .env file, and given test_table a schema with an integer primary key along with a string field. 
 
 <img width="420" alt="Screen Shot 2022-05-13 at 10 03 04 AM" src="https://user-images.githubusercontent.com/46248021/168300673-4abc4358-7537-4817-96ff-86f06e083f91.png">
 
