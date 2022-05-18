@@ -10,7 +10,7 @@ I'll flesh out this guide more whenever I set this up on my Windows machine. I u
 
 # Java Backend
 
-The Java code is a Spring Boot application initialized with Spring Initializr which can be found [here](https://start.spring.io/). I used Spring 2.6.7, Jar packaging, Java 11, and Gradle as the package manager. For dependencies, I included: Spring Web, its necessary co-dependencies described [here](https://spring.io/guides/tutorials/rest/), and PostgreSQK JDBC driver.
+The Java code is a Spring Boot application initialized with Spring Initializr which can be found [here](https://start.spring.io/). I used Spring 2.6.7, Jar packaging, Java 11, and Gradle as the package manager. For dependencies, I included: Spring Web, its necessary co-dependencies described [here](https://spring.io/guides/tutorials/rest/), and PostgreSQL JDBC driver.
 
 I tried to make running the Java code as easy as possible, but I expect that we'll run into issues with differing OSes and project environments. Hopefully, you should be able to navigate to the root directory of the project and run `./gradlew bootRun`. A successful attempt of that will look like this:
 
