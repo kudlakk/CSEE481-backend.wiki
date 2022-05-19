@@ -8,6 +8,50 @@ https://www.pgadmin.org/download/
 
 I'll flesh out this guide more whenever I set this up on my Windows machine. I used my Leidos mac to do initial setup stuff, and they have Leidos managed installers for all of this. The basic idea though is that you want to start up a Postgres server using PostgreSQL 13, and you can connect to it using pgAdmin 4. Inside pgAdmin, you can create tables and stuff for the server. On my end, I created a table called test_table with an integer id and a string name. Future goal is to create a universal schema for this db that we can all import and use. 
 
+### Fleshed out Database Standup on Windows
+
+Go here: https://www.postgresql.org/download/
+
+Click the big Windows button
+
+![image](https://user-images.githubusercontent.com/46248021/169179256-b022b1e1-54b1-4735-84ce-fce510ab1bc3.png)
+
+Click download the installer:
+
+![image](https://user-images.githubusercontent.com/46248021/169179318-6f670815-c642-43b7-ba24-bfe03e73bb42.png)
+
+Click the download button for windows:
+
+![image](https://user-images.githubusercontent.com/46248021/169179368-840d1f01-60ab-4931-bc7e-599a08189cd7.png)
+
+When the exe downloads, run it. In the download wizard, just use all the defaults. Make sure you remember what you set the master password to, this will be important later when you're asked for it. For me, Postgres installed to `C:\Program Files\PostgreSQL`
+
+![image](https://user-images.githubusercontent.com/46248021/169179479-f3f17b11-7cdf-4e53-8049-772d3a47694c.png)
+
+Ok the next few parts are kind of weird so bear with me. To start the Postgres server, you'll need to run a batch file called `runpsql.bat` which for me is found in `C:\Program Files\PostgreSQL\13\scripts` (the place where postgres is installed in the scripts folder). 
+
+![image](https://user-images.githubusercontent.com/46248021/169179700-597cd5c9-7ac0-4a96-ae52-7df523e4ce62.png)
+
+When you run that file, a terminal window should pop up. You should be able to just use all the defaults by pressing the enter key through all the prompts. Make sure you remember the master password that you set for the postgres user. Also, you'll want to remember the values used here because you'll need them to set up your .env file in the Java project so that the Java server can connect to the database. Here's what this will look like when you're done:
+
+![image](https://user-images.githubusercontent.com/46248021/169179903-7e1103a5-9391-4ac0-b3ac-31273cccc131.png)
+
+Now that the database server is running, we can connect to it with pgadmin4. To open pgadmin4, run the file located at `C:\Program Files\PostgreSQL\13\pgAdmin 4\bin\pgAdmin4.exe`:
+
+![image](https://user-images.githubusercontent.com/46248021/169180009-9298dc41-e572-4cfd-af53-bd152c624b2a.png)
+
+You'll be prompted to set up a master password:
+
+![image](https://user-images.githubusercontent.com/46248021/169180060-135f332f-a802-4b9c-8d5f-1955a7531805.png)
+
+To connect to the database server, click the "Servers" button. This should prompt you for the password that the user 'postgres' uses to connect to the database. Enter that password to establish a connection:
+
+![image](https://user-images.githubusercontent.com/46248021/169180174-10981605-c57f-4367-a9a6-58e61285ba45.png)
+
+Voila, you're in. Be sure to play around with this and google some stuff or ask me about how it works (I'm new to it as well). You should be able to use this pgadmin window to create tables, view data, create data, update data, etc. This will be useful for visualizing the contents of our local db copies. 
+
+![image](https://user-images.githubusercontent.com/46248021/169180273-fb31c250-72b8-4eaa-8de3-0361b5133a9f.png)
+
 # Java Backend
 
 The Java code is a Spring Boot application initialized with Spring Initializr which can be found [here](https://start.spring.io/). I used Spring 2.6.7, Jar packaging, Java 11, and Gradle as the package manager. For dependencies, I included: Spring Web, its necessary co-dependencies described [here](https://spring.io/guides/tutorials/rest/), and PostgreSQL JDBC driver.
