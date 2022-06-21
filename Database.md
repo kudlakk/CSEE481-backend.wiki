@@ -1,0 +1,1 @@
+`INSERT INTO "Account"("username", "password", "name", "email") VALUES ('kudlakk', 'somebcrypthash', 'Kryzstof Kudlak', 'kkudlak45@gmail.com');`
