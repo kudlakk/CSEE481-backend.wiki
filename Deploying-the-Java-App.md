@@ -15,6 +15,6 @@ run `./gradlew bootJar`
 run `sudo service backend-app start`
 
 
-I followed the guide here to install as an init.d service:
+to set this up, I followed the guide here to install as an init.d service:
 https://docs.spring.io/spring-boot/docs/current/reference/html/deployment.html
 
