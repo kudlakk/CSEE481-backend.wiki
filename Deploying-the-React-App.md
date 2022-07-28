@@ -19,6 +19,6 @@ also i followed this guide: https://mherman.org/blog/dockerizing-a-react-app/
 
 inside the EC2 instance, i'm following this to install docker and get the daemon running: 
 
-u can run `docker ps` to see all the current running images
-u can run `docker images` to see all the built images
-u can run `docker stop [container id]` to stop one of the images
+- u can run `docker ps` to see all the current running images
+- u can run `docker images` to see all the built images
+- u can run `docker stop [container id]` to stop one of the images
