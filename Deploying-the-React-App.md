@@ -16,3 +16,5 @@ docker run \
 "testing-stuff" can be replaced with whatever image name
 
 also i followed this guide: https://mherman.org/blog/dockerizing-a-react-app/
+
+inside the EC2 instance, i'm following this to install docker and get the daemon running: https://docs.aws.amazon.com/AmazonECS/latest/developerguide/create-container-image.html
