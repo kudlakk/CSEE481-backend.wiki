@@ -2,14 +2,16 @@ I set up the React app to use docker (will do the same with Java app soon) so th
 
 `docker build -t testing-stuff .`
 
-`docker run \            
+```
+docker run \            
     -itd \
     --rm \
     -v ${PWD}:/app \
     -v /app/node_modules \
     -p 3000:3000 \
     -e CHOKIDAR_USEPOLLING=true \
-    testing-stuff`
+    testing-stuff
+```
 
 "testing-stuff" can be replaced with whatever image name
 
