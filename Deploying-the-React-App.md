@@ -1,0 +1,16 @@
+I set up the React app to use docker (will do the same with Java app soon) so that I can run it in the same EC2 instance as the Java app (so we can stay in free tier). Here's the cmds I used to build and run the image:
+
+`docker build -t testing-stuff .`
+
+`docker run \            
+    -itd \
+    --rm \
+    -v ${PWD}:/app \
+    -v /app/node_modules \
+    -p 3000:3000 \
+    -e CHOKIDAR_USEPOLLING=true \
+    testing-stuff`
+
+"testing-stuff" can be replaced with whatever image name
+
+also i followed this guide: https://mherman.org/blog/dockerizing-a-react-app/
