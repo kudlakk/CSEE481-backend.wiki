@@ -22,3 +22,13 @@ inside the EC2 instance, i'm following this to install docker and get the daemon
 - u can run `docker ps` to see all the current running images
 - u can run `docker images` to see all the built images
 - u can run `docker stop [container id]` to stop one of the images
+
+ok and with the java app we run this to build:
+
+`./gradlew bootBuildImage --imageName=testing-java`
+
+and this to run: 
+
+`docker run -itd -p 8080:8080 testing-java`
+
+and of course the image name "testing-java" can be replaced with whatever
