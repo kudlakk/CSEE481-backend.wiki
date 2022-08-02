@@ -1,3 +1,5 @@
+****NOTE**** I no longer have the Java server deployed like this. It's now deployed using docker
+
 Log in to AWS, go to EC2, find the backend app instance and click on it:
 
 <img width="1461" alt="Screen Shot 2022-06-29 at 10 13 35 AM" src="https://user-images.githubusercontent.com/46248021/176458469-37d81686-3eb0-4fba-8f93-eefa76ca1f49.png">
