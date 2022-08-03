@@ -21,6 +21,11 @@ Doing so should cause the Java container to require less memory and will hopeful
 Here's the command I ended up using to run it on the EC2 instance:
 `sudo docker run -itd -p 8080:8080 --env JAVA_TOOL_OPTIONS='-Xss256K -XX:ReservedCodeCacheSize=64M -XX:MaxMetaspaceSize=64M -Xmx64M' 59eacacd966c `
 
+Some resources as well:
+https://stackoverflow.com/questions/67593945/how-to-solve-memory-issues-with-paketo-buildpack-used-to-build-a-spring-boot-app
+https://paketo.io/docs/howto/java/
+https://spring.io/guides/gs/spring-boot-docker/
+
 Below is how to set it up as a service (we no longer do this)
 
 Log in to AWS, go to EC2, find the backend app instance and click on it:
