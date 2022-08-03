@@ -1,4 +1,25 @@
-****NOTE**** I no longer have the Java server deployed like this. It's now deployed using docker
+Here's how to deploy the Java app to docker
+
+with the java app we run this to build:
+
+`./gradlew bootBuildImage --imageName=testing-java`
+
+and this to run: 
+
+`docker run -itd -p 8080:8080 testing-java`
+
+and of course the image name "testing-java" can be replaced with whatever
+
+
+I tried this on the EC2 instance (which has very minimal memory allocated to it so that we can stay in the free tier of AWS). After attempting to run the container, I get the following error:
+![Screen Shot 2022-08-03 at 10 09 37 AM](https://user-images.githubusercontent.com/46248021/182629324-d9a0abd3-cd03-41ee-8802-2e49f5fb2f88.png)
+
+I did a whole bunch of googling to figure out how to fix this. I believe the solution is to override the `JAVA_TOOL_OPTIONS` environment variable and set the following flags:
+`-XX:MaxDirectMemorySize=, -XX:MaxMetaspaceSize=, -XX:ReservedCodeCacheSize=`
+Doing so should cause the Java container to require less memory and will hopefully allow it to run. 
+
+
+Below is how to set it up as a service (we no longer do this)
 
 Log in to AWS, go to EC2, find the backend app instance and click on it:
 
