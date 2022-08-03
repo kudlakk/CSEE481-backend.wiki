@@ -18,6 +18,8 @@ I did a whole bunch of googling to figure out how to fix this. I believe the sol
 `-XX:MaxDirectMemorySize=, -XX:MaxMetaspaceSize=, -XX:ReservedCodeCacheSize=`
 Doing so should cause the Java container to require less memory and will hopefully allow it to run. 
 
+Here's the command I ended up using to run it on the EC2 instance:
+`sudo docker run -itd -p 8080:8080 --env JAVA_TOOL_OPTIONS='-Xss256K -XX:ReservedCodeCacheSize=64M -XX:MaxMetaspaceSize=64M -Xmx64M' 59eacacd966c `
 
 Below is how to set it up as a service (we no longer do this)
 
