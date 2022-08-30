@@ -13,6 +13,8 @@ docker run \
     testing-stuff
 ```
 
+`docker run -itd -v ${PWD}:/app -v /app/node_modules -p 3000:3000 testing-stuff`
+
 "testing-stuff" can be replaced with whatever image name
 
 also i followed this guide: https://mherman.org/blog/dockerizing-a-react-app/
