@@ -21,6 +21,15 @@ Doing so should cause the Java container to require less memory and will hopeful
 Here's the command I ended up using to run it on the EC2 instance:
 `sudo docker run -itd -p 8080:8080 --env JAVA_TOOL_OPTIONS='-Xss256K -XX:ReservedCodeCacheSize=64M -XX:MaxMetaspaceSize=64M -Xmx64M' 59eacacd966c `
 
+^ Ok this *was* the command to use, but I have since changed up the environment a bit. We need environment variables, so do cd into the CSEE481-backend directory in the AWS host. Then run the same command as above, but also point it to the .env file in that directory.
+
+`sudo docker run -itd -p 8080:8080 --env JAVA_TOOL_OPTIONS='-Xss256K -XX:ReservedCodeCacheSize=64M -XX:MaxMetaspaceSize=64M -Xmx64M' --env-file .env 59eacacd966c `
+
+
+
+
+
+
 Some resources as well:
 https://stackoverflow.com/questions/67593945/how-to-solve-memory-issues-with-paketo-buildpack-used-to-build-a-spring-boot-app
 https://paketo.io/docs/howto/java/
